@@ -1,0 +1,11 @@
+$kind: http-request
+name: http://localhost:1400/auth/varify
+description: ""
+url: http://localhost:1400/auth/varify?token=7031a20f7a49594c451dcb1ff388f40b46ffff2223ce47b68c3bf4571a63dd25
+method: POST
+queryParams:
+  token: 7031a20f7a49594c451dcb1ff388f40b46ffff2223ce47b68c3bf4571a63dd25
+body:
+  type: json
+  content: ""
+order: 4000

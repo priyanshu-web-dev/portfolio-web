@@ -1,0 +1,25 @@
+$kind: http-request
+description: ""
+url: http://localhost:1400/api/createTask
+method: POST
+headers:
+  Authorization: Bearer
+    eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMWZlMzZhNGViMTQ5MTUxYzMxNTlhNiIsImlhdCI6MTc5NzI1MzMxMiwiZXhwIjoxNzk3MjU0MjEyfQ.vMKcxD5ggogDys1aZT6qT4wHEzlUTxJb0tyaw31SqDI
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\": \"Complete MERN project\",\r
+
+    \  \"description\": \"Build the task management backend\",\r
+
+    \  \"status\": \"todo\",\r
+
+    \  \"priority\": \"high\",\r
+
+    \  \"dueDate\": \"2026-12-20T00:00:00.000Z\",\r
+
+    \  \"tags\": [\"MERN\", \"Backend\"]\r
+
+    }"
+order: 5000

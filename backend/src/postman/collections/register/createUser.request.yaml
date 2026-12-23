@@ -1,0 +1,18 @@
+$kind: http-request
+description: ""
+url: http://localhost:1400/auth/register
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"kanak jadoun\",\r
+
+    \    \"email\":\"kanak@gmail.com\",\r
+
+    \    \"password\":\"kanak@1234\",\r
+
+    \    \"role\":\"user\"\r
+
+    }"
+order: 3000

@@ -1,0 +1,12 @@
+$kind: http-request
+description: ""
+url: http://localhost:1400/auth/forgot
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \ \"email\":\"mihika@gmail.com\"\r
+
+    }"
+order: 3000
