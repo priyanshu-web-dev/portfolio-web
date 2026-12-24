@@ -58,7 +58,7 @@ let promise;
 export const connectDB = () => {
   if (mongoose.connection.readyState === 1) return Promise.resolve();
   if (!promise) {
-    promise = mongoose.connect(process.env.MONGO_URI).catch((err) => {
+    promise = mongoose.connect(process.env.MONGO_URL).catch((err) => {
       promise = null;
       throw err;
     });
