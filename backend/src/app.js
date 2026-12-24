@@ -1,6 +1,7 @@
 import express from "express"
 import cors from "cors"
 import cookieParser from 'cookie-parser'
+import {connectDB} from "./src/config/db.js"
 
 import healthRoute from "./routes/healthRoutes.js"
 import authRoutes from "./routes/authRoutes.js"
@@ -10,6 +11,16 @@ const app = express()
 
 app.use(express.json())
 app.use(cookieParser())
+
+app.use(async (req, res, next) => {
+  try {
+    await connectDB();
+    next();
+  } catch (error) {
+    console.error("DB error:", error.message);
+    res.status(500).json({ success: false, message: "Database connection failed" });
+  }
+});
 
 app.use(
   cors({
