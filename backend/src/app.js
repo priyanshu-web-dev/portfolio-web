@@ -25,7 +25,7 @@ app.use("/api",taskRoutes)
 app.get("/",(req,res)=>{
   res.status(200).json({
     sucess:true,
-    message:"task management api is working"
+    message:"portfolio web is working api is working"
   })
 })
 
