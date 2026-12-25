@@ -17,8 +17,8 @@ app.use(async (req, res, next) => {
     await connectDB();
     next();
   } catch (error) {
-    console.error("DB error:", error.message);
-    res.status(500).json({ success: false, message: "Database connection failed" });
+    // console.error("DB error:", error.message);
+    res.status(500).json({ success: false, message: "Database connection failed", err:error.message});
   }
 });
 
