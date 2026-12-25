@@ -55,7 +55,7 @@ import mongoose from "mongoose";
 
 let promise;
 
-export const connectDB = () => {
+ const connectDB = () => {
   if (mongoose.connection.readyState === 1) return Promise.resolve();
   if (!promise) {
     promise = mongoose.connect(process.env.MONGO_URL).catch((err) => {
@@ -65,3 +65,5 @@ export const connectDB = () => {
   }
   return promise;
 };
+
+export default connectDB

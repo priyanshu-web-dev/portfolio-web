@@ -1,4 +1,4 @@
-full stact project for the authentication
+full stack project for the authentication
 
 #Frontend
 
