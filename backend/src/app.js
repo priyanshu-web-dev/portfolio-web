@@ -24,7 +24,7 @@ app.use(async (req, res, next) => {
 
 app.use(
   cors({
-    origin:process.env.CLIENT_URL,
+    origin:process.env.Frontend_Url,
     credentials:true
   })
 )
