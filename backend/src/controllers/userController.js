@@ -35,7 +35,7 @@ export const getUser = async(req,res)=>{
     const  id = req.user._id
 
     console.log(req.user)
-    const findUser = await User.findOne(id)
+    const findUser = await User.findById(id)
 
        if(!findUser){
       return res.status(404).json({

@@ -6,16 +6,14 @@ import { useDispatch, useSelector } from "react-redux";
 import useFetchData from '../../hooks/useFetchUser';
 
 import "./Home.css" ;
-import { setLoading } from '../../redux/slices/userSlice';
+import toast from 'react-hot-toast';
 
 const Home = () => {
-   useFetchData()
-  // const dispatch = useDispatch()
- 
+    useFetchData()
   
-  
- const {userData,error,loading,token } = useSelector((state)=>state.user)
-//  console.log(token)
+ const {error,loading ,userData,token} = useSelector((state)=>state.user)
+console.log(userData)
+
 
   return (
     <div>
@@ -24,18 +22,13 @@ const Home = () => {
         <Sidebar/>
         <main>
        
-       {/* <div>
-        {loading ? <h1>loading...</h1> : 
-        <div>
-        <h1>{userData.name}</h1>
-        <h2>{userData.email}</h2>
-        <h3>{userData.role}</h3>
-        </div>
-      }
-      {
-        error && <h1>{error}</h1>
+       <div>
+       {
+        error && <h1>{toast.error(error)}</h1>
       } 
-       </div> */}
+      {loading && <h1>loading...</h1> }
+
+       </div>
          
         </main>
       </div>

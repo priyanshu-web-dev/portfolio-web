@@ -12,50 +12,38 @@ import {
 const useFetchData = () => {
 
   const SERVER_URL = import.meta.env.VITE_SERVER_URL;
-
   const token = useSelector((state) => state.user.token);
-
+  const userData = useSelector((state)=>state.user.userData)
+  
   const dispatch = useDispatch();
 
-  const fetchUser = useCallback(async () => {
-
+  const fetchUser =useCallback( async ()=>{
     try {
       dispatch(setLoading(true));
-
       const response = await axios.get(
         `${SERVER_URL}/api/getUser`,
         {
           headers: {
             Authorization: `Bearer ${token}`
-          }
-        }
-      );
-
+          } } )
+           console.log(response.data)
       if (response.data.success) {
+        // console.log(response.data)
         dispatch(setUserData(response.data.user));
       }
-
     } catch (error) {
-
-      dispatch(
-        setError(
-          error.response?.data?.message ||
-          "Something went wrong"
-        )
-      );
-
+      console.log( error.response?.data)
+      dispatch( setError( error.response?.data?.msg || "Something went wrong" ));
     } finally {
       dispatch(setLoading(false));
     }
+}, [dispatch])
 
-  }, [SERVER_URL, token, dispatch]);
+useEffect(()=>{
+  fetchUser()
+},[fetchUser])
+ 
+return fetchUser
+}
 
-  useEffect(() => {
-    if (token) {
-      fetchUser();
-    }
-  }, [fetchUser]);
-
-};
-
-export default useFetchData;
+export default useFetchData

@@ -42,7 +42,7 @@ const Login = () => {
           localStorage.setItem("token",response?.data?.token);
 
            dispatch(setToken(response?.data?.token))
-          navigate("/");
+          navigate("/admin");
           toast.success(response?.data?.msg || "user logged in sucessfully!")
         }
       }
