@@ -10,6 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@reduxjs/toolkit": "^2.17.0",
     "@tailwindcss/vite": "^4.3.5",
     "axios": "^1.23.0",
     "lucide-react": "^1.96.0",
@@ -17,6 +18,7 @@
     "react-dom": "^19.3.1",
     "react-hot-toast": "^2.6.1",
     "react-icons": "^5.7.0",
+    "react-redux": "^9.3.3",
     "react-router-dom": "^7.18.8",
     "tailwindcss": "^4.3.5"
   },

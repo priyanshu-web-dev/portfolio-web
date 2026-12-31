@@ -11,7 +11,7 @@ const App = () => {
     <>
     <Toaster />
       <Routes>
-        <Route path="/admin" element={<Home />} />
+        <Route path="/" element={<Home />} />
         <Route path="/admin/login" element={<Login />}/> 
         <Route path="/admin/register" element={<Register />}/> 
       </Routes>

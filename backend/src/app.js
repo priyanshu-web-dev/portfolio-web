@@ -5,7 +5,7 @@ import connectDB from "./config/db.js"
 
 import healthRoute from "./routes/healthRoutes.js"
 import authRoutes from "./routes/authRoutes.js"
-import taskRoutes from "./routes/taskRoute.js"
+import userRoutes from "./routes/userRoute.js"
 
 const app = express()
 
@@ -31,7 +31,7 @@ app.use(
 
 app.use("/api/health",healthRoute)
 app.use("/auth",authRoutes)
-app.use("/api",taskRoutes)
+app.use("/api",userRoutes)
 
 app.get("/",(req,res)=>{
   res.status(200).json({
