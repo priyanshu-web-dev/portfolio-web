@@ -39,8 +39,7 @@ const Login = () => {
         );
 
         if(response?.data?.sucess){
-          // localStorage.setItem("token",response?.data?.token);
-          console.log(response?.data)
+          localStorage.setItem("token",response?.data?.token);
 
            dispatch(setToken(response?.data?.token))
           navigate("/");

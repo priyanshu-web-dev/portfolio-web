@@ -32,12 +32,13 @@ import User from "../models/user.js"
 
 export const getUser = async(req,res)=>{
    try{
-    const {id} = req.user._id
+    const  id = req.user._id
 
-    const findUser = await User.findOne({_id:id})
+    console.log(req.user)
+    const findUser = await User.findOne(id)
 
        if(!findUser){
-      return res.status(404)({
+      return res.status(404).json({
         sucess:false,
         msg:"something went wrong to find the user task!"
       })

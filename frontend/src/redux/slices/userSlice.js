@@ -4,7 +4,7 @@ const userSlice = createSlice({
   name: "user",
   initialState: {
     userData: null,
-    token: "",
+    token: localStorage.getItem("token" || ""),
     loading: false,
     error:"",
     skills: [],

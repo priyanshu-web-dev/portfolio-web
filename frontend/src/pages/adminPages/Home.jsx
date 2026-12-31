@@ -9,13 +9,13 @@ import "./Home.css" ;
 import { setLoading } from '../../redux/slices/userSlice';
 
 const Home = () => {
-  //  useFetchData()
+   useFetchData()
   // const dispatch = useDispatch()
  
   
   
  const {userData,error,loading,token } = useSelector((state)=>state.user)
- console.log(token)
+//  console.log(token)
 
   return (
     <div>
